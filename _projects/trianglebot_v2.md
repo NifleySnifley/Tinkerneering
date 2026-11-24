@@ -3,7 +3,7 @@ layout: project
 projid: trbp-v2
 title:  "TriangleBot V2"
 date:   2024-7-12 00:00:00 -0500
-wip: true
+wip: false
 categories: project
 description: TriangleBot V2 is the second iteration of my holonomic-drive mobile robot base currently under development.
 image: trianglebot_v2/trbp_v2_full.jpg

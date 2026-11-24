@@ -6,7 +6,7 @@ date:   2026-8-1 00:00:00 -0500
 wip: true
 categories: project
 description: A third BLDC motor controller completely redesigned using [EPC23102 GaN power stages](https://epc-co.com/epc/products/gan-fets-and-ics/epc23102) and high-bandwidth hall-effect current sensors aiming to operate at higher voltages (48-65V) and be able to efficiently control low-electrical-time-constant motors in a small form factor
-image: bldc_v3/kicad_board.png
+image: bldc_v3/board_front.jpg
 links:
  - "[PCB Designs Codeberg](https://codeberg.org/Nifley/BLDC_V3)"
 ---

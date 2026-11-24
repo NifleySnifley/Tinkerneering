@@ -3,7 +3,7 @@ layout: project
 projid: diffy-slider
 title:  "Differential Slider-Arm"
 date:   2025-06-1 00:00:00 -0500
-wip: true
+wip: false
 categories: project
 description: A lightweight differential mechanism I built to learn more about optimal control and system identification.
 image: diffyslider/IMG_1971.png
